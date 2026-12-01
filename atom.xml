@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://bflam1.github.io/RSS/atom.xml</id>
   <title>Mend.io Unified Release Notes</title>
-  <updated>2026-11-30T11:36:43+00:00</updated>
+  <updated>2026-11-30T14:55:09+00:00</updated>
   <author>
     <name>Mend Release Bot</name>
     <email>noreply@bflam1.github.io</email>
@@ -12,20 +12,20 @@
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Aggregated RSS, Atom, and HTML of all Mend release notes.</subtitle>
   <entry>
-    <id>https://github.com/mend/renovate-ce-ee/releases/tag/15.12.0</id>
-    <title>Mend Renovate CC-EE: 15.12.0</title>
-    <updated>2026-11-30T14:30:18.148385+00:00</updated>
+    <id>https://github.com/mend/renovate-ce-ee/releases/tag/15.13.0</id>
+    <title>Mend Renovate CC-EE: 15.13.0</title>
+    <updated>2026-12-01T06:45:10.216914+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
     <content type="html">&lt;p&gt;&lt;/p&gt;</content>
-    <link href="https://github.com/mend/renovate-ce-ee/releases/tag/15.12.0"/>
-    <published>2026-11-30T11:36:43+00:00</published>
+    <link href="https://github.com/mend/renovate-ce-ee/releases/tag/15.13.0"/>
+    <published>2026-11-30T14:55:09+00:00</published>
   </entry>
   <entry>
     <id>https://docs.mend.io/integrations/latest/mend-for-bitbucket-data-center-release-notes</id>
     <title>Mend for Bitbucket DC: Version 26.11.1.1 (29-November-2026)</title>
-    <updated>2026-11-30T14:30:18.148380+00:00</updated>
+    <updated>2026-12-01T06:45:10.216908+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -59,7 +59,7 @@
   <entry>
     <id>https://docs.mend.io/integrations/latest/mend-for-gitlab-release-notes</id>
     <title>Mend for GitLab: Version 26.11.1.1 (29-November-2026)</title>
-    <updated>2026-11-30T14:30:18.148374+00:00</updated>
+    <updated>2026-12-01T06:45:10.216903+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -83,7 +83,7 @@
 &lt;p&gt;&lt;strong&gt;Resolved Issues&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;(SAST)&lt;/strong&gt; Fixed an issue where SAST scans on unmerged pull requests incorrectly overwrote the base branch project's commit ID and context tags. This ensured that project tags accurately reflect the state of the base branch rather than temporary pull request data, maintaining data integrity for users tracking release branch commits via the API.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;(SAST)&lt;/strong&gt; Fixed an issue where a SAST scan of a pull request or merge request overwrote the {{commitId}} and {{CTX}} tags of the base branch project with the values of the pull request scan. These tags are now updated only by scans of the base branch.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;(SCA)&lt;/strong&gt; Fixed an issue where Java reachability analysis was incorrectly skipped during repository integration scans if the initial Gradle wrapper execution failed. The analysis now correctly proceeds when the system successfully recovers and resolves all dependencies using the global Gradle installation.&lt;/p&gt;
@@ -102,7 +102,7 @@
   <entry>
     <id>https://docs.mend.io/integrations/latest/mend-for-github-enterprise-release-notes</id>
     <title>Mend for GitHub Enterprise: Version 26.11.1.1 (29-November-2026)</title>
-    <updated>2026-11-30T14:30:18.148369+00:00</updated>
+    <updated>2026-12-01T06:45:10.216898+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -126,7 +126,7 @@
 &lt;p&gt;&lt;strong&gt;Resolved Issues&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;(SAST)&lt;/strong&gt; Fixed an issue where SAST scans on unmerged pull requests incorrectly overwrote the base branch project's commit ID and context tags. This ensured that project tags accurately reflect the state of the base branch rather than temporary pull request data, maintaining data integrity for users tracking release branch commits via the API.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;(SAST)&lt;/strong&gt; Fixed an issue where a SAST scan of a pull request or merge request overwrote the {{commitId}} and {{CTX}} tags of the base branch project with the values of the pull request scan. These tags are now updated only by scans of the base branch.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;(SCA)&lt;/strong&gt; Fixed an issue where Java reachability analysis was incorrectly skipped during repository integration scans if the initial Gradle wrapper execution failed. The analysis now correctly proceeds when the system successfully recovers and resolves all dependencies using the global Gradle installation.&lt;/p&gt;
@@ -148,7 +148,7 @@
   <entry>
     <id>https://docs.mend.io/integrations/latest/mend-for-github-com-release-notes</id>
     <title>Mend for GitHub.com: Version 26.11.1 (29-November-2026)</title>
-    <updated>2026-11-30T14:30:18.148363+00:00</updated>
+    <updated>2026-12-01T06:45:10.216893+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -174,7 +174,7 @@
 &lt;p&gt;&lt;strong&gt;Resolved Issues&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;(SAST)&lt;/strong&gt; Fixed an issue where SAST scans on unmerged pull requests incorrectly overwrote the base branch project's commit ID and context tags. This ensured that project tags accurately reflect the state of the base branch rather than temporary pull request data, maintaining data integrity for users tracking release branch commits via the API.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;(SAST)&lt;/strong&gt; Fixed an issue where a SAST scan of a pull request or merge request overwrote the {{commitId}} and {{CTX}} tags of the base branch project with the values of the pull request scan. These tags are now updated only by scans of the base branch.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;(SCA)&lt;/strong&gt; Fixed an issue where Java reachability analysis was incorrectly skipped during repository integration scans if the initial Gradle wrapper execution failed. The analysis now correctly proceeds when the system successfully recovers and resolves all dependencies using the global Gradle installation.&lt;/p&gt;
@@ -193,7 +193,7 @@
   <entry>
     <id>https://docs.mend.io/integrations/latest/mend-developer-platform-release-notes</id>
     <title>Mend Developer Platform: Version 26.11.1 (29-November-2026)</title>
-    <updated>2026-11-30T14:30:18.148356+00:00</updated>
+    <updated>2026-12-01T06:45:10.216887+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -244,7 +244,7 @@
   <entry>
     <id>https://docs.mend.io/legacy-sca/latest/mend-unified-agent-release-notes</id>
     <title>Mend Unified Agent: Version 26.10.2 (16-November-2026)</title>
-    <updated>2026-11-30T14:30:18.148351+00:00</updated>
+    <updated>2026-12-01T06:45:10.216882+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -264,26 +264,53 @@
   </entry>
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-cli-release-notes</id>
-    <title>Mend CLI: Version 26.10.2.5 (19-November-2026)</title>
-    <updated>2026-11-30T14:30:18.148345+00:00</updated>
+    <title>Mend CLI: Version 26.11.1.8 (30-November-2026)</title>
+    <updated>2026-12-01T06:45:10.216876+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
     <content type="html">
+&lt;p&gt;&lt;strong&gt;New Features and Updates&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;(SAST)&lt;/strong&gt; Agentic Triage is now available in the Mend CLI. Add the --agentic-triage flag to your mend code command (or set &lt;code&gt;MEND_SAST_AGENTIC_TRIAGE=true&lt;/code&gt;), and an AI agent assesses the new findings of the scan as true or false positives. To also keep them locally, add --agentic-triage-report &lt;file&gt; to write a JSON report. Please note that it requires &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/code-findings-triage"&gt;Code Findings Triage&lt;/a&gt; to be enabled for the organization.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;(SCA)&lt;/strong&gt; Command output in scan results, such as failed build hooks, now utilizes short inline labels (**&lt;strong&gt;Out:&lt;/strong&gt;** and **&lt;strong&gt;Diag:&lt;/strong&gt;**) instead of multi-line headings. This change optimizes space in the pull-request view by excluding labels from the character limit, allowing more relevant output to be displayed. Additionally, these labels avoid using the word "error" to prevent triggering unrelated automations.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;(SCA)&lt;/strong&gt; Optimized the repository scan preparation process by centralizing scan-wide setup steps—including pre-build hooks, package manager screening, and host-rule assignment—into a dedicated phase. This architectural update ensures a more consistent environment for the unified engine while maintaining existing scan behaviors.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;(SCA)&lt;/strong&gt; Enhanced the security of repository scan results by implementing automatic masking for sensitive data, including passwords, tokens, and user credentials, in both scan logs and the UI. Improved the reliability of parallel scan stages to ensure results are accurately recorded under their respective steps. Additionally, shared configuration files now report consistent results across multiple package managers, prioritizing failed results to ensure visibility of potential issues.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;(SCA)&lt;/strong&gt; The host rule environment variable mapping has been enhanced to provide more granular control and improved flexibility. The tool now applies these mappings directly, ensuring each command receives only the specific variables it requires. Additionally, credential names in environment variable mappings are now case-insensitive, and collisions between multiple rules mapping to the same variable are automatically resolved with priority given to active package managers, accompanied by an informational message.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;(SCA)&lt;/strong&gt; Introduced a new configuration setting, &lt;code&gt;reachabilityMaxRamPercentage&lt;/code&gt;, to provide granular control over memory allocation for the Reachability engine. This setting allows users to specify the maximum RAM percentage for the Reachability JVM, preventing memory-related failures in constrained environments. Additionally, out-of-memory errors are now surfaced as clear warning logs and SCA results, ensuring better visibility into analysis gaps without requiring manual log inspection.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;Resolved Issues&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Hotfix: &lt;/strong&gt;Security fix to resolve CVE-2026-114938 (Java4Shell).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;(SCA)&lt;/strong&gt; Fixed an issue where Java reachability analysis was incorrectly skipped during repository integration scans if the initial Gradle wrapper execution failed. The analysis now correctly proceeds when the system successfully recovers and resolves all dependencies using the global Gradle installation.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;(SCA)&lt;/strong&gt; Fixed an issue where Java reachability analysis failed with an Out of Memory (OOM) error when processing large Gradle dependency trees. The analysis now efficiently handles repeated subtrees across multiple modules by deduplicating child dependencies and utilizing more memory-efficient data structures.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;(SCA)&lt;/strong&gt; Fixed an issue where the SCA wrapper could inadvertently load and execute Composer plugins from a scanned project's directory during version checks. The system now explicitly disables plugin loading for these checks, ensuring that scanning untrusted repositories does not result in unauthorized code execution on the scan host.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
 </content>
     <link href="https://docs.mend.io/platform/latest/mend-cli-release-notes"/>
-    <published>2026-11-19T00:00:00+00:00</published>
+    <published>2026-11-30T00:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-ai-release-notes</id>
     <title>Mend AI: Version 25.12.1 (05-January-2026)</title>
-    <updated>2026-11-30T14:30:18.148340+00:00</updated>
+    <updated>2026-12-01T06:45:10.216871+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -318,7 +345,7 @@
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-container-release-notes</id>
     <title>Mend Container: Version 26.10.2 (15-November-2026)</title>
-    <updated>2026-11-30T14:30:18.148333+00:00</updated>
+    <updated>2026-12-01T06:45:10.216865+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -335,8 +362,8 @@
   </entry>
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-sast-release-notes</id>
-    <title>Mend SAST: Version 26.10.2 (16-November-2026)</title>
-    <updated>2026-11-30T14:30:18.148325+00:00</updated>
+    <title>Mend SAST: Version 26.11.1 (30-November-2026)</title>
+    <updated>2026-12-01T06:45:10.216856+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -344,32 +371,84 @@
 &lt;p&gt;&lt;strong&gt;New Features and Updates&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;Introduced a new guided &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/sast-adoption-wizard"&gt;onboarding wizard&lt;/a&gt; that enables users to easily activate SAST scanning for their repositories directly from the Mend Platform. This streamlined flow enables quick repository selection and pilot scan execution without manual configuration, providing immediate visibility into scan results and security findings. Additionally, users can now delegate the onboarding process to colleagues via email invitations, facilitating team-wide adoption.&lt;/p&gt;
+&lt;p&gt;Agentic Triage is now available in the Mend CLI. Add the --agentic-triage flag to your mend code command (or set &lt;code&gt;MEND_SAST_AGENTIC_TRIAGE=true&lt;/code&gt;), and an AI agent assesses the new findings of the scan as true or false positives. To also keep them locally, add --agentic-triage-report &lt;file&gt; to write a JSON report. Please note that it requires &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/code-findings-triage"&gt;&lt;u&gt;Code Findings Triage&lt;/u&gt;&lt;/a&gt; to be enabled for the organization.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Enhanced the &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/create-global-code-scan-configuration"&gt;Global Scan Configuration&lt;/a&gt; by implementing language filtering based on engine generation. This update ensures that only languages supported by the current engine generation are displayed, streamlining the configuration process and improving selection accuracy for scan setups.&lt;/p&gt;
+&lt;p&gt;Introduced the ability to customize Mend's predefined rule set or define completely &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/protocol-customization"&gt;custom CWEs&lt;/a&gt; through a guided wizard, enabling security teams to represent proprietary vulnerability classes not covered by standard sets. These user-defined CWEs are treated as first-class citizens, appearing in scan configurations, compliance reporting, and workflow automation. The feature includes full version history for iterative tuning and reverts.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;For writing the rules, a new tool was introduced to the Mend MCP server, enabling security champions to author and validate custom detection rules directly within AI-native development environments in natural language. This integration provides real-time guidance on schema and syntax, enabling local rule testing and refinement against the repository context without source code leaving the environment. Validated rules can be published to the platform by administrators, streamlining the resolution of any detection gaps through a fast, local iteration loop.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Introducing the Gen 2 detection engine for &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/kotlin-gen-2"&gt;Kotlin&lt;/a&gt; and &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/kotlin-mobile-gen-2"&gt;Kotlin Mobile&lt;/a&gt;, with improved CWE and framework coverage for accurate, scalable scans.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;The Gen 2 engine is the default for new organizations. As an existing customer, reach out to Mend Support to get it activated.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Enhanced the SAST Code Findings report by adding Organization Name and Application Name columns across CSV, JSON, and XML formats. This update enables security managers to efficiently route findings to specific application owners at scale. In CSV reports, these new columns are appended to the end of the existing data for consistent reporting.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Improved Java Stored XSS detection for Spring MVC applications. Mend SAST now recognizes `JdbcTemplate.query` with `RowMapper` as a taint source and models Spring `Model`, `ModelMap`, and `ModelAndView` as taint-carrying containers. Additionally, Spring `StringUtils.trimWhitespace` is now supported as a pass-through transformer, and the HTML-tag detection logic has been expanded to include common tags like `&lt;li&gt;`, `&lt;ul&gt;`, and `&lt;table&gt;`. These updates ensure more accurate identification of cross-site scripting vulnerabilities in Spring-based environments.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Introduced a JSON builder for JavaScript libraries to automate the creation of External Threat Intelligence (ETI) files. This update replaces manual JSON editing with a structured builder and incorporates both static and dynamic agentic resolvers. The implementation supports JavaScript-specific JSON structures, including callback argument binding information, ensuring more accurate and efficient library analysis.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed an issue where CWE-798 Hardcoded Password/Credentials values were inconsistently masked across different programming languages. The engine now correctly identifies and tags secret literal positions in PHP, ensuring sensitive values are redacted in both the Code Findings Sink column and the finding Overview.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Improved Go security analysis by adding support for AWS Lambda event types and Sarama Kafka consumer groups as taint sources. The engine now correctly identifies entry points in `lambda.Start` handlers and follows data flow through Kafka message values. These findings are reported as low-probability findings, ensuring comprehensive coverage for serverless and message-broker inputs when enabled in the scan configuration.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;Resolved Issues&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;Fixed an issue where it failed to detect vulnerabilities in Express route handlers wrapped in `asyncHandler` or similar wrapper functions. The JavaScript engine now correctly identifies these wrapped functions as entry points, ensuring comprehensive analysis and reporting of security findings, such as SSRF (CWE-918) and Log Forging (CWE-117), within these handlers.&lt;/p&gt;
+&lt;p&gt;Fixed an issue where SAST scans on unmerged pull requests incorrectly overwrote the base branch project's commit ID and context tags. This ensured that project tags accurately reflect the state of the base branch rather than temporary pull request data, maintaining data integrity for users tracking release branch commits via the API.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Enhanced the JavaScript Gen 2 engine to improve detection of DOM XSS vulnerabilities. The analysis now identifies tainted data in additional jQuery AJAX callback shapes.&lt;/p&gt;
+&lt;p&gt;Fixed an issue where the &lt;a data-scope="external" href="http://vb.net/" rel="external noreferrer"&gt;VB.Net&lt;/a&gt; engine incorrectly matched method calls to unrelated project functions with the same name, leading to false-positive security findings. The engine now validates argument counts and receiver types to ensure accurate data flow analysis. Additionally, logic was updated to prevent tainted file content from being misidentified as a path-related security flaw (CWE-73).&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Improved the accuracy of the Swift Gen 2 engine by reducing false positives for CWE-117 (Log Injection) and CWE-295 (Insecure TLS Configuration). Swift `print` and `debugPrint` findings are now categorized as low-probability, hiding them by default to focus on persistent logging sinks. Additionally, the engine now correctly recognizes certificate and public-key pinning in `URLSession` challenge handlers, preventing incorrect reports of insecure configurations when proper validation is present.&lt;/p&gt;
+&lt;p&gt;Fixed an issue where several Java taint sources were not identified in AWS Lambda, Kafka, and Spring handlers. The analysis engine now correctly detects these sources, improving vulnerability coverage for CWE-089 and other injection-based risks.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed an issue where it failed to identify several Python taint sources, leading to false negatives. The engine now correctly detects untrusted data from AWS Lambda events, S3 object keys, SQS and SNS records, and Kafka message values. These sources are now tracked across various sinks to ensure comprehensive vulnerability detection, including SQL injection.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed an issue where several Scala taint sources were not correctly identified, leading to missed vulnerability findings. The analysis engine now correctly detects taint sources from AWS Lambda events, S3 object keys, SQS message bodies, and Akka-HTTP file uploads. This update ensures comprehensive vulnerability coverage across various sinks, including SQL injection, for Scala applications.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed an issue where several C# taint sources were not correctly identified, leading to false negatives in SAST scans. The analysis engine now properly recognizes taint sources from AWS Lambda S3 events, SQS messages, and Kafka message values, ensuring comprehensive vulnerability detection across these handlers.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed an issue where SQL injection vulnerabilities in NestJS projects using Drizzle ORM were not detected. The analysis engine now correctly identifies `sql.raw()` as a security sink, ensuring that tainted user input from sources like `@Query` parameters is accurately reported as a CWE-89 finding. This update covers direct imports, re-exports through workspace packages, and various import aliases, providing comprehensive detection for Drizzle-based applications.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed an issue where SQL Injection was not detected in C# applications when user input was stored in and retrieved from `DataTable` or Typed `DataSet` rows. The engine now correctly tracks taint propagation through these data structures and recognizes `Controller.HttpContext.Request` as a valid input source. Additionally, Enterprise Library data access methods are now supported as built-in sinks, and custom property-based taint sources are supported across all classes.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed an issue where CWE-117 (Log Forging) false positives were reported for JavaScript code using the `pino` logger. Since `pino` automatically JSON-escapes log entries, tainted values cannot forge new log lines. The analysis engine now recognizes default `pino` loggers and their child loggers as safe, while continuing to report findings for loggers configured with plain-text prettifying transports.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed an issue where several Kotlin taint sources were not correctly identified during scans, leading to false-negative findings. The analysis engine now correctly detects tainted data from sources such as AWS Lambda events, S3 object keys, SQS messages, Kafka consumer records, and Spring `@RequestBody` fields. These improvements ensure more comprehensive vulnerability coverage and accurate reporting for Kotlin applications across various frameworks and cloud services.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed an issue where CWE-117 (Log Forging) false positives were reported in Java projects using JSON log layouts or encoders, such as JsonTemplateLayout or LogstashEncoder. Additionally, the analysis engine now correctly handles request values bound to non-String types, including UUID, LocalDate, and BigDecimal, to prevent inaccurate vulnerability findings.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
 </content>
     <link href="https://docs.mend.io/platform/latest/mend-sast-release-notes"/>
-    <published>2026-11-16T00:00:00+00:00</published>
+    <published>2026-11-30T00:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-sca-release-notes</id>
     <title>Mend SCA: Version 26.10.2 (15-November-2026)</title>
-    <updated>2026-11-30T14:30:18.148308+00:00</updated>
+    <updated>2026-12-01T06:45:10.216842+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -399,7 +478,7 @@
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-platform-release-notes</id>
     <title>Mend AppSec Platform: Version 26.11.1 (29-November-2026)</title>
-    <updated>2026-11-30T14:30:18.148278+00:00</updated>
+    <updated>2026-12-01T06:45:10.216819+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
