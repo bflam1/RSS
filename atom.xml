@@ -14,7 +14,7 @@
   <entry>
     <id>https://github.com/mend/renovate-ce-ee/releases/tag/15.13.0</id>
     <title>Mend Renovate CC-EE: 15.13.0</title>
-    <updated>2026-12-01T06:45:10.216914+00:00</updated>
+    <updated>2026-12-01T14:30:22.899639+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -25,7 +25,7 @@
   <entry>
     <id>https://docs.mend.io/integrations/latest/mend-for-bitbucket-data-center-release-notes</id>
     <title>Mend for Bitbucket DC: Version 26.11.1.1 (29-November-2026)</title>
-    <updated>2026-12-01T06:45:10.216908+00:00</updated>
+    <updated>2026-12-01T14:30:22.899629+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -59,7 +59,7 @@
   <entry>
     <id>https://docs.mend.io/integrations/latest/mend-for-gitlab-release-notes</id>
     <title>Mend for GitLab: Version 26.11.1.1 (29-November-2026)</title>
-    <updated>2026-12-01T06:45:10.216903+00:00</updated>
+    <updated>2026-12-01T14:30:22.899619+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -102,7 +102,7 @@
   <entry>
     <id>https://docs.mend.io/integrations/latest/mend-for-github-enterprise-release-notes</id>
     <title>Mend for GitHub Enterprise: Version 26.11.1.1 (29-November-2026)</title>
-    <updated>2026-12-01T06:45:10.216898+00:00</updated>
+    <updated>2026-12-01T14:30:22.899609+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -148,7 +148,7 @@
   <entry>
     <id>https://docs.mend.io/integrations/latest/mend-for-github-com-release-notes</id>
     <title>Mend for GitHub.com: Version 26.11.1 (29-November-2026)</title>
-    <updated>2026-12-01T06:45:10.216893+00:00</updated>
+    <updated>2026-12-01T14:30:22.899598+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -193,7 +193,7 @@
   <entry>
     <id>https://docs.mend.io/integrations/latest/mend-developer-platform-release-notes</id>
     <title>Mend Developer Platform: Version 26.11.1 (29-November-2026)</title>
-    <updated>2026-12-01T06:45:10.216887+00:00</updated>
+    <updated>2026-12-01T14:30:22.899585+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -244,7 +244,7 @@
   <entry>
     <id>https://docs.mend.io/legacy-sca/latest/mend-unified-agent-release-notes</id>
     <title>Mend Unified Agent: Version 26.10.2 (16-November-2026)</title>
-    <updated>2026-12-01T06:45:10.216882+00:00</updated>
+    <updated>2026-12-01T14:30:22.899575+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -265,7 +265,7 @@
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-cli-release-notes</id>
     <title>Mend CLI: Version 26.11.1.8 (30-November-2026)</title>
-    <updated>2026-12-01T06:45:10.216876+00:00</updated>
+    <updated>2026-12-01T14:30:22.899564+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -310,7 +310,7 @@
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-ai-release-notes</id>
     <title>Mend AI: Version 25.12.1 (05-January-2026)</title>
-    <updated>2026-12-01T06:45:10.216871+00:00</updated>
+    <updated>2026-12-01T14:30:22.899552+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -345,7 +345,7 @@
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-container-release-notes</id>
     <title>Mend Container: Version 26.10.2 (15-November-2026)</title>
-    <updated>2026-12-01T06:45:10.216865+00:00</updated>
+    <updated>2026-12-01T14:30:22.899540+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -363,7 +363,7 @@
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-sast-release-notes</id>
     <title>Mend SAST: Version 26.11.1 (30-November-2026)</title>
-    <updated>2026-12-01T06:45:10.216856+00:00</updated>
+    <updated>2026-12-01T14:30:22.899525+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -448,7 +448,7 @@
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-sca-release-notes</id>
     <title>Mend SCA: Version 26.10.2 (15-November-2026)</title>
-    <updated>2026-12-01T06:45:10.216842+00:00</updated>
+    <updated>2026-12-01T14:30:22.899502+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -478,7 +478,7 @@
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-platform-release-notes</id>
     <title>Mend AppSec Platform: Version 26.11.1 (29-November-2026)</title>
-    <updated>2026-12-01T06:45:10.216819+00:00</updated>
+    <updated>2026-12-01T14:30:22.899473+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
