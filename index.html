@@ -81,7 +81,7 @@
 <p>Introduced the ability to customize Mend's predefined rule set or define completely <a href="https://docs.mend.io/platform/latest/protocol-customization">custom CWEs</a> through a guided wizard, enabling security teams to represent proprietary vulnerability classes not covered by standard sets. These user-defined CWEs are treated as first-class citizens, appearing in scan configurations, compliance reporting, and workflow automation. The feature includes full version history for iterative tuning and reverts.</p>
 <ul>
 <li>
-<p>For writing the rules, a new tool was introduced to the Mend MCP server, enabling security champions to author and validate custom detection rules directly within AI-native development environments in natural language. This integration provides real-time guidance on schema and syntax, enabling local rule testing and refinement against the repository context without source code leaving the environment. Validated rules can be published to the platform by administrators, streamlining the resolution of any detection gaps through a fast, local iteration loop.</p>
+<p>For writing the rules, a new tool was introduced to the Mend MCP server, enabling security champions to author and validate custom detection rules directly within AI-native development environments in natural language. This integration provides real-time guidance on schema and syntax, enabling local rule testing and refinement against the repository context without source code leaving the environment. Validated rules can be published to the platform by administrators, streamlining the resolution of any detection gaps through a fast, local iteration loop. This feature will be rolled out gradually over the coming weeks.</p>
 </li>
 </ul>
 </li>
@@ -227,6 +227,9 @@
 <li>
 <p><strong>(SCA)</strong> Fixed an issue where the SCA wrapper could inadvertently load and execute Composer plugins from a scanned project's directory during version checks. The system now explicitly disables plugin loading for these checks, ensuring that scanning untrusted repositories does not result in unauthorized code execution on the scan host.</p>
 </li>
+<li>
+<p><strong>(SCA)</strong> Fixed an issue where Go modules used at runtime were incorrectly reported as test dependencies when development dependencies were included in a scan. This occurred in multi-package modules or Go workspaces when a module was used in both runtime code and tests. Runtime modules are now correctly identified and scoped regardless of their usage in test packages.</p>
+</li>
 </ul>
 
   </section>
@@ -294,148 +297,52 @@
   </section>
   <hr/>
   <section>
-    <h2><a href="https://docs.mend.io/integrations/latest/mend-for-github-com-release-notes">Mend for GitHub.com: Version 26.11.1 (29-November-2026)</a></h2>
-    <time datetime="2026-11-29T00:00:00+00:00">2026-11-29T00:00:00+00:00</time>
+    <h2><a href="https://docs.mend.io/integrations/latest/mend-for-github-com-release-notes">Mend for GitHub.com: Version 26.11.1.2 (04-December-2026)</a></h2>
+    <time datetime="2026-12-04T00:00:00+00:00">2026-12-04T00:00:00+00:00</time>
     
 <p><strong>New Features and Updates</strong></p>
 <ul>
 <li>
 <p><strong>(SCA)</strong> Command output in scan results, such as failed build hooks, now utilizes short inline labels (**<strong>Out:</strong>** and **<strong>Diag:</strong>**) instead of multi-line headings. This change optimizes space in the pull-request view by excluding labels from the character limit, allowing more relevant output to be displayed. Additionally, these labels avoid using the word "error" to prevent triggering unrelated automations.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Optimized the repository scan preparation process by centralizing scan-wide setup steps—including pre-build hooks, package manager screening, and host-rule assignment—into a dedicated phase. This architectural update ensures a more consistent environment for the unified engine while maintaining existing scan behaviors.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Enhanced the security of repository scan results by implementing automatic masking for sensitive data, including passwords, tokens, and user credentials, in both scan logs and the UI. Improved the reliability of parallel scan stages to ensure results are accurately recorded under their respective steps. Additionally, shared configuration files now report consistent results across multiple package managers, prioritizing failed results to ensure visibility of potential issues.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> The host rule environment variable mapping has been enhanced to provide more granular control and improved flexibility. The tool now applies these mappings directly, ensuring each command receives only the specific variables it requires. Additionally, credential names in environment variable mappings are now case-insensitive, and collisions between multiple rules mapping to the same variable are automatically resolved with priority given to active package managers, accompanied by an informational message.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Introduced a new configuration setting, <code>reachabilityMaxRamPercentage</code>, to provide granular control over memory allocation for the Reachability engine. This setting allows users to specify the maximum RAM percentage for the Reachability JVM, preventing memory-related failures in constrained environments. Additionally, out-of-memory errors are now surfaced as clear warning logs and SCA results, ensuring better visibility into analysis gaps without requiring manual log inspection.</p>
-</li>
-</ul>
-<p><strong>Resolved Issues</strong></p>
-<ul>
-<li>
-<p><strong>(SAST)</strong> Fixed an issue where a SAST scan of a pull request or merge request overwrote the {{commitId}} and {{CTX}} tags of the base branch project with the values of the pull request scan. These tags are now updated only by scans of the base branch.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where Java reachability analysis was incorrectly skipped during repository integration scans if the initial Gradle wrapper execution failed. The analysis now correctly proceeds when the system successfully recovers and resolves all dependencies using the global Gradle installation.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where Java reachability analysis failed with an Out of Memory (OOM) error when processing large Gradle dependency trees. The analysis now efficiently handles repeated subtrees across multiple modules by deduplicating child dependencies and utilizing more memory-efficient data structures.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where the SCA wrapper could inadvertently load and execute Composer plugins from a scanned project's directory during version checks. The system now explicitly disables plugin loading for these checks, ensuring that scanning untrusted repositories does not result in unauthorized code execution on the scan host.</p>
 </li>
 </ul>
 
   </section>
   <hr/>
   <section>
-    <h2><a href="https://docs.mend.io/integrations/latest/mend-for-github-enterprise-release-notes">Mend for GitHub Enterprise: Version 26.11.1.1 (29-November-2026)</a></h2>
-    <time datetime="2026-11-29T00:00:00+00:00">2026-11-29T00:00:00+00:00</time>
+    <h2><a href="https://docs.mend.io/integrations/latest/mend-for-github-enterprise-release-notes">Mend for GitHub Enterprise: Version 26.11.1.2 (03-December-2026)</a></h2>
+    <time datetime="2026-12-03T00:00:00+00:00">2026-12-03T00:00:00+00:00</time>
     
-<p>Unified Agent 26.9.3.1 | <a href="https://github.com/renovatebot/renovate/releases/tag/44.257.3" rel="external noreferrer"><u>Renovate 44.257.3</u></a> | Remediate 26.11.1 | Pre-Scan Builder (PSB) 25.8.1</p>
 <p><strong>New Features and Updates</strong></p>
 <ul>
 <li>
 <p><strong>(SCA)</strong> Command output in scan results, such as failed build hooks, now utilizes short inline labels (**<strong>Out:</strong>** and **<strong>Diag:</strong>**) instead of multi-line headings. This change optimizes space in the pull-request view by excluding labels from the character limit, allowing more relevant output to be displayed. Additionally, these labels avoid using the word "error" to prevent triggering unrelated automations.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Optimized the repository scan preparation process by centralizing scan-wide setup steps—including pre-build hooks, package manager screening, and host-rule assignment—into a dedicated phase. This architectural update ensures a more consistent environment for the unified engine while maintaining existing scan behaviors.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Enhanced the security of repository scan results by implementing automatic masking for sensitive data, including passwords, tokens, and user credentials, in both scan logs and the UI. Improved the reliability of parallel scan stages to ensure results are accurately recorded under their respective steps. Additionally, shared configuration files now report consistent results across multiple package managers, prioritizing failed results to ensure visibility of potential issues.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> The host rule environment variable mapping has been enhanced to provide more granular control and improved flexibility. The tool now applies these mappings directly, ensuring each command receives only the specific variables it requires. Additionally, credential names in environment variable mappings are now case-insensitive, and collisions between multiple rules mapping to the same variable are automatically resolved with priority given to active package managers, accompanied by an informational message.</p>
-</li>
-</ul>
-<p><strong>Resolved Issues</strong></p>
-<ul>
-<li>
-<p><strong>(SAST)</strong> Fixed an issue where a SAST scan of a pull request or merge request overwrote the {{commitId}} and {{CTX}} tags of the base branch project with the values of the pull request scan. These tags are now updated only by scans of the base branch.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where Java reachability analysis was incorrectly skipped during repository integration scans if the initial Gradle wrapper execution failed. The analysis now correctly proceeds when the system successfully recovers and resolves all dependencies using the global Gradle installation.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where Java reachability analysis failed with an Out of Memory (OOM) error when processing large Gradle dependency trees. The analysis now efficiently handles repeated subtrees across multiple modules by deduplicating child dependencies and utilizing more memory-efficient data structures.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where the SCA wrapper could inadvertently load and execute Composer plugins from a scanned project's directory during version checks. The system now explicitly disables plugin loading for these checks, ensuring that scanning untrusted repositories does not result in unauthorized code execution on the scan host.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where active license policy violations were not correctly reflected in the GitHub Mend License Check when a library also had ignored vulnerability alerts. The system now accurately distinguishes between ignored security vulnerabilities and active license violations, ensuring that license compliance status remains visible in the check run even when specific CVEs are suppressed.</p>
 </li>
 </ul>
 
   </section>
   <hr/>
   <section>
-    <h2><a href="https://docs.mend.io/integrations/latest/mend-for-gitlab-release-notes">Mend for GitLab: Version 26.11.1.1 (29-November-2026)</a></h2>
-    <time datetime="2026-11-29T00:00:00+00:00">2026-11-29T00:00:00+00:00</time>
+    <h2><a href="https://docs.mend.io/integrations/latest/mend-for-gitlab-release-notes">Mend for GitLab: Version 26.11.1.2 (03-December-2026)</a></h2>
+    <time datetime="2026-12-03T00:00:00+00:00">2026-12-03T00:00:00+00:00</time>
     
-<p>Unified Agent 26.9.3.1 | <a href="https://github.com/renovatebot/renovate/releases/tag/44.257.3" rel="external noreferrer"><u>Renovate 44.257.3</u></a> | Remediate 26.11.1 | Pre-Scan Builder (PSB) 25.8.1</p>
 <p><strong>New Features and Updates</strong></p>
 <ul>
 <li>
 <p><strong>(SCA)</strong> Command output in scan results, such as failed build hooks, now utilizes short inline labels (**<strong>Out:</strong>** and **<strong>Diag:</strong>**) instead of multi-line headings. This change optimizes space in the pull-request view by excluding labels from the character limit, allowing more relevant output to be displayed. Additionally, these labels avoid using the word "error" to prevent triggering unrelated automations.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Optimized the repository scan preparation process by centralizing scan-wide setup steps—including pre-build hooks, package manager screening, and host-rule assignment—into a dedicated phase. This architectural update ensures a more consistent environment for the unified engine while maintaining existing scan behaviors.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Enhanced the security of repository scan results by implementing automatic masking for sensitive data, including passwords, tokens, and user credentials, in both scan logs and the UI. Improved the reliability of parallel scan stages to ensure results are accurately recorded under their respective steps. Additionally, shared configuration files now report consistent results across multiple package managers, prioritizing failed results to ensure visibility of potential issues.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> The host rule environment variable mapping has been enhanced to provide more granular control and improved flexibility. The tool now applies these mappings directly, ensuring each command receives only the specific variables it requires. Additionally, credential names in environment variable mappings are now case-insensitive, and collisions between multiple rules mapping to the same variable are automatically resolved with priority given to active package managers, accompanied by an informational message.</p>
-</li>
-</ul>
-<p><strong>Resolved Issues</strong></p>
-<ul>
-<li>
-<p><strong>(SAST)</strong> Fixed an issue where a SAST scan of a pull request or merge request overwrote the {{commitId}} and {{CTX}} tags of the base branch project with the values of the pull request scan. These tags are now updated only by scans of the base branch.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where Java reachability analysis was incorrectly skipped during repository integration scans if the initial Gradle wrapper execution failed. The analysis now correctly proceeds when the system successfully recovers and resolves all dependencies using the global Gradle installation.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where Java reachability analysis failed with an Out of Memory (OOM) error when processing large Gradle dependency trees. The analysis now efficiently handles repeated subtrees across multiple modules by deduplicating child dependencies and utilizing more memory-efficient data structures.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where the SCA wrapper could inadvertently load and execute Composer plugins from a scanned project's directory during version checks. The system now explicitly disables plugin loading for these checks, ensuring that scanning untrusted repositories does not result in unauthorized code execution on the scan host.</p>
 </li>
 </ul>
 
   </section>
   <hr/>
   <section>
-    <h2><a href="https://docs.mend.io/integrations/latest/mend-for-bitbucket-data-center-release-notes">Mend for Bitbucket DC: Version 26.11.1.1 (29-November-2026)</a></h2>
-    <time datetime="2026-11-29T00:00:00+00:00">2026-11-29T00:00:00+00:00</time>
+    <h2><a href="https://docs.mend.io/integrations/latest/mend-for-bitbucket-data-center-release-notes">Mend for Bitbucket DC: Version 26.11.1.2 (03-December-2026)</a></h2>
+    <time datetime="2026-12-03T00:00:00+00:00">2026-12-03T00:00:00+00:00</time>
     
-<p>Unified Agent 26.9.3.1 | <a href="https://github.com/renovatebot/renovate/releases/tag/44.257.3" rel="external noreferrer"><u>Renovate 44.257.3</u></a> | Remediate 26.11.1 | Pre-Scan Builder (PSB) 25.8.1</p>
 <p><strong>New Features and Updates</strong></p>
 <ul>
 <li>
 <p><strong>(SCA)</strong> Command output in scan results, such as failed build hooks, now utilizes short inline labels (**<strong>Out:</strong>** and **<strong>Diag:</strong>**) instead of multi-line headings. This change optimizes space in the pull-request view by excluding labels from the character limit, allowing more relevant output to be displayed. Additionally, these labels avoid using the word "error" to prevent triggering unrelated automations.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Optimized the repository scan preparation process by centralizing scan-wide setup steps—including pre-build hooks, package manager screening, and host-rule assignment—into a dedicated phase. This architectural update ensures a more consistent environment for the unified engine while maintaining existing scan behaviors.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Enhanced the security of repository scan results by implementing automatic masking for sensitive data, including passwords, tokens, and user credentials, in both scan logs and the UI. Improved the reliability of parallel scan stages to ensure results are accurately recorded under their respective steps. Additionally, shared configuration files now report consistent results across multiple package managers, prioritizing failed results to ensure visibility of potential issues.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> The host rule environment variable mapping has been enhanced to provide more granular control and improved flexibility. The tool now applies these mappings directly, ensuring each command receives only the specific variables it requires. Additionally, credential names in environment variable mappings are now case-insensitive, and collisions between multiple rules mapping to the same variable are automatically resolved with priority given to active package managers, accompanied by an informational message.</p>
-</li>
-</ul>
-<p><strong>Resolved Issues</strong></p>
-<ul>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where the SCA wrapper could inadvertently load and execute Composer plugins from a scanned project's directory during version checks. The system now explicitly disables plugin loading for these checks, ensuring that scanning untrusted repositories does not result in unauthorized code execution on the scan host.</p>
 </li>
 </ul>
 
