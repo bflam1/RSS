@@ -17,10 +17,6 @@
 </li>
 <li>
 <p><strong>SPDX Excel report updates</strong></p>
-</li>
-</ul>
-<ul>
-<li>
 <ul>
 <li>
 <p><strong>Primary Purpose column (SPDX 2.3 only):</strong> The Package Info sheet of the SPDX 2.3 Excel report now includes a <strong>Primary Purpose</strong> column. This SPDX 2.3 field describes what a package is for (for example, Application, Library, Framework, Container, Operating System, Firmware, or Source). The SPDX JSON export already includes this field, so the Excel report is now aligned with it. The SPDX 2.2 Excel report is unchanged because the field is not part of SPDX 2.2.</p>
@@ -75,7 +71,7 @@
 <p><strong>New Features and Updates</strong></p>
 <ul>
 <li>
-<p>Agentic Triage is now available in the Mend CLI. Add the --agentic-triage flag to your mend code command (or set <code>MEND_SAST_AGENTIC_TRIAGE=true</code>), and an AI agent assesses the new findings of the scan as true or false positives. To also keep them locally, add --agentic-triage-report  to write a JSON report. Please note that it requires <a href="https://docs.mend.io/platform/latest/code-findings-triage"><u>Code Findings Triage</u></a> to be enabled for the organization.</p>
+<p><a href="https://docs.mend.io/platform/latest/code-findings-triage">Agentic Triage</a> is now available in the Mend CLI. Add the --agentic-triage flag to your mend code command (or set <code>MEND_SAST_AGENTIC_TRIAGE=true</code>), and an AI agent assesses the new findings of the scan as true or false positives. To also keep them locally, add --agentic-triage-report  to write a JSON report. Please note that it requires <a href="https://docs.mend.io/platform/latest/code-findings-triage"><u>Code Findings Triage</u></a> to be enabled for the organization.</p>
 </li>
 <li>
 <p>Introduced the ability to customize Mend's predefined rule set or define completely <a href="https://docs.mend.io/platform/latest/protocol-customization">custom CWEs</a> through a guided wizard, enabling security teams to represent proprietary vulnerability classes not covered by standard sets. These user-defined CWEs are treated as first-class citizens, appearing in scan configurations, compliance reporting, and workflow automation. The feature includes full version history for iterative tuning and reverts.</p>
@@ -198,7 +194,7 @@
 <p><strong>New Features and Updates</strong></p>
 <ul>
 <li>
-<p><strong>(SAST)</strong> Agentic Triage is now available in the Mend CLI. Add the --agentic-triage flag to your mend code command (or set <code>MEND_SAST_AGENTIC_TRIAGE=true</code>), and an AI agent assesses the new findings of the scan as true or false positives. To also keep them locally, add --agentic-triage-report  to write a JSON report. Please note that it requires <a href="https://docs.mend.io/platform/latest/code-findings-triage">Code Findings Triage</a> to be enabled for the organization.</p>
+<p><strong>(SAST)</strong> <a href="https://docs.mend.io/platform/latest/code-findings-triage">Agentic Triage</a> is now available in the Mend CLI. Add the --agentic-triage flag to your mend code command (or set <code>MEND_SAST_AGENTIC_TRIAGE=true</code>), and an AI agent assesses the new findings of the scan as true or false positives. To also keep them locally, add --agentic-triage-report  to write a JSON report. Please note that it requires <a href="https://docs.mend.io/platform/latest/code-findings-triage">Code Findings Triage</a> to be enabled for the organization.</p>
 </li>
 <li>
 <p><strong>(SCA)</strong> Command output in scan results, such as failed build hooks, now utilizes short inline labels (**<strong>Out:</strong>** and **<strong>Diag:</strong>**) instead of multi-line headings. This change optimizes space in the pull-request view by excluding labels from the character limit, allowing more relevant output to be displayed. Additionally, these labels avoid using the word "error" to prevent triggering unrelated automations.</p>
@@ -349,8 +345,8 @@
   </section>
   <hr/>
   <section>
-    <h2><a href="https://github.com/mend/renovate-ce-ee/releases/tag/15.13.0">Mend Renovate CC-EE: 15.13.0</a></h2>
-    <time datetime="2026-12-02T13:18:39+00:00">2026-12-02T13:18:39+00:00</time>
+    <h2><a href="https://github.com/mend/renovate-ce-ee/releases/tag/mend-renovate-enterprise-edition-11.0.0-beta1">Mend Renovate CC-EE: mend-renovate-enterprise-edition-11.0.0-beta1</a></h2>
+    <time datetime="2026-12-07T16:54:41+00:00">2026-12-07T16:54:41+00:00</time>
     <p></p>
   </section>
   <hr/>

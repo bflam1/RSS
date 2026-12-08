@@ -7,13 +7,13 @@
     <atom:link href="https://bflam1.github.io/RSS/atom.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:54:41 +0000</lastBuildDate>
     <item>
-      <title>Mend Renovate CC-EE: 15.13.0</title>
-      <link>https://github.com/mend/renovate-ce-ee/releases/tag/15.13.0</link>
+      <title>Mend Renovate CC-EE: mend-renovate-enterprise-edition-11.0.0-beta1</title>
+      <link>https://github.com/mend/renovate-ce-ee/releases/tag/mend-renovate-enterprise-edition-11.0.0-beta1</link>
       <description>&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://github.com/mend/renovate-ce-ee/releases/tag/15.13.0</guid>
-      <pubDate>Wed, 02 Dec 2026 13:18:39 +0000</pubDate>
+      <guid isPermaLink="false">https://github.com/mend/renovate-ce-ee/releases/tag/mend-renovate-enterprise-edition-11.0.0-beta1</guid>
+      <pubDate>Mon, 07 Dec 2026 16:54:41 +0000</pubDate>
     </item>
     <item>
       <title>Mend for Bitbucket DC: Version 26.11.1.2 (03-December-2026)</title>
@@ -142,7 +142,7 @@
 &lt;p&gt;&lt;strong&gt;New Features and Updates&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;(SAST)&lt;/strong&gt; Agentic Triage is now available in the Mend CLI. Add the --agentic-triage flag to your mend code command (or set &lt;code&gt;MEND_SAST_AGENTIC_TRIAGE=true&lt;/code&gt;), and an AI agent assesses the new findings of the scan as true or false positives. To also keep them locally, add --agentic-triage-report &lt;file&gt; to write a JSON report. Please note that it requires &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/code-findings-triage"&gt;Code Findings Triage&lt;/a&gt; to be enabled for the organization.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;(SAST)&lt;/strong&gt; &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/code-findings-triage"&gt;Agentic Triage&lt;/a&gt; is now available in the Mend CLI. Add the --agentic-triage flag to your mend code command (or set &lt;code&gt;MEND_SAST_AGENTIC_TRIAGE=true&lt;/code&gt;), and an AI agent assesses the new findings of the scan as true or false positives. To also keep them locally, add --agentic-triage-report &lt;file&gt; to write a JSON report. Please note that it requires &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/code-findings-triage"&gt;Code Findings Triage&lt;/a&gt; to be enabled for the organization.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;(SCA)&lt;/strong&gt; Command output in scan results, such as failed build hooks, now utilizes short inline labels (**&lt;strong&gt;Out:&lt;/strong&gt;** and **&lt;strong&gt;Diag:&lt;/strong&gt;**) instead of multi-line headings. This change optimizes space in the pull-request view by excluding labels from the character limit, allowing more relevant output to be displayed. Additionally, these labels avoid using the word "error" to prevent triggering unrelated automations.&lt;/p&gt;
@@ -231,7 +231,7 @@
 &lt;p&gt;&lt;strong&gt;New Features and Updates&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;Agentic Triage is now available in the Mend CLI. Add the --agentic-triage flag to your mend code command (or set &lt;code&gt;MEND_SAST_AGENTIC_TRIAGE=true&lt;/code&gt;), and an AI agent assesses the new findings of the scan as true or false positives. To also keep them locally, add --agentic-triage-report &lt;file&gt; to write a JSON report. Please note that it requires &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/code-findings-triage"&gt;&lt;u&gt;Code Findings Triage&lt;/u&gt;&lt;/a&gt; to be enabled for the organization.&lt;/p&gt;
+&lt;p&gt;&lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/code-findings-triage"&gt;Agentic Triage&lt;/a&gt; is now available in the Mend CLI. Add the --agentic-triage flag to your mend code command (or set &lt;code&gt;MEND_SAST_AGENTIC_TRIAGE=true&lt;/code&gt;), and an AI agent assesses the new findings of the scan as true or false positives. To also keep them locally, add --agentic-triage-report &lt;file&gt; to write a JSON report. Please note that it requires &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/code-findings-triage"&gt;&lt;u&gt;Code Findings Triage&lt;/u&gt;&lt;/a&gt; to be enabled for the organization.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Introduced the ability to customize Mend's predefined rule set or define completely &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/protocol-customization"&gt;custom CWEs&lt;/a&gt; through a guided wizard, enabling security teams to represent proprietary vulnerability classes not covered by standard sets. These user-defined CWEs are treated as first-class citizens, appearing in scan configurations, compliance reporting, and workflow automation. The feature includes full version history for iterative tuning and reverts.&lt;/p&gt;
@@ -342,10 +342,6 @@
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;SPDX Excel report updates&lt;/strong&gt;&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;Primary Purpose column (SPDX 2.3 only):&lt;/strong&gt; The Package Info sheet of the SPDX 2.3 Excel report now includes a &lt;strong&gt;Primary Purpose&lt;/strong&gt; column. This SPDX 2.3 field describes what a package is for (for example, Application, Library, Framework, Container, Operating System, Firmware, or Source). The SPDX JSON export already includes this field, so the Excel report is now aligned with it. The SPDX 2.2 Excel report is unchanged because the field is not part of SPDX 2.2.&lt;/p&gt;

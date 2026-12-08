@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://bflam1.github.io/RSS/atom.xml</id>
   <title>Mend.io Unified Release Notes</title>
-  <updated>2026-12-04T00:00:00+00:00</updated>
+  <updated>2026-12-07T16:54:41+00:00</updated>
   <author>
     <name>Mend Release Bot</name>
     <email>noreply@bflam1.github.io</email>
@@ -12,20 +12,20 @@
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Aggregated RSS, Atom, and HTML of all Mend release notes.</subtitle>
   <entry>
-    <id>https://github.com/mend/renovate-ce-ee/releases/tag/15.13.0</id>
-    <title>Mend Renovate CC-EE: 15.13.0</title>
-    <updated>2026-12-07T14:30:23.985572+00:00</updated>
+    <id>https://github.com/mend/renovate-ce-ee/releases/tag/mend-renovate-enterprise-edition-11.0.0-beta1</id>
+    <title>Mend Renovate CC-EE: mend-renovate-enterprise-edition-11.0.0-beta1</title>
+    <updated>2026-12-08T04:58:27.532676+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
     <content type="html">&lt;p&gt;&lt;/p&gt;</content>
-    <link href="https://github.com/mend/renovate-ce-ee/releases/tag/15.13.0"/>
-    <published>2026-12-02T13:18:39+00:00</published>
+    <link href="https://github.com/mend/renovate-ce-ee/releases/tag/mend-renovate-enterprise-edition-11.0.0-beta1"/>
+    <published>2026-12-07T16:54:41+00:00</published>
   </entry>
   <entry>
     <id>https://docs.mend.io/integrations/latest/mend-for-bitbucket-data-center-release-notes</id>
     <title>Mend for Bitbucket DC: Version 26.11.1.2 (03-December-2026)</title>
-    <updated>2026-12-07T14:30:23.985562+00:00</updated>
+    <updated>2026-12-08T04:58:27.532666+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -43,7 +43,7 @@
   <entry>
     <id>https://docs.mend.io/integrations/latest/mend-for-gitlab-release-notes</id>
     <title>Mend for GitLab: Version 26.11.1.2 (03-December-2026)</title>
-    <updated>2026-12-07T14:30:23.985551+00:00</updated>
+    <updated>2026-12-08T04:58:27.532656+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -61,7 +61,7 @@
   <entry>
     <id>https://docs.mend.io/integrations/latest/mend-for-github-enterprise-release-notes</id>
     <title>Mend for GitHub Enterprise: Version 26.11.1.2 (03-December-2026)</title>
-    <updated>2026-12-07T14:30:23.985540+00:00</updated>
+    <updated>2026-12-08T04:58:27.532647+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -79,7 +79,7 @@
   <entry>
     <id>https://docs.mend.io/integrations/latest/mend-for-github-com-release-notes</id>
     <title>Mend for GitHub.com: Version 26.11.1.2 (04-December-2026)</title>
-    <updated>2026-12-07T14:30:23.985522+00:00</updated>
+    <updated>2026-12-08T04:58:27.532636+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -97,7 +97,7 @@
   <entry>
     <id>https://docs.mend.io/integrations/latest/mend-developer-platform-release-notes</id>
     <title>Mend Developer Platform: Version 26.11.1 (29-November-2026)</title>
-    <updated>2026-12-07T14:30:23.985509+00:00</updated>
+    <updated>2026-12-08T04:58:27.532620+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -148,7 +148,7 @@
   <entry>
     <id>https://docs.mend.io/legacy-sca/latest/mend-unified-agent-release-notes</id>
     <title>Mend Unified Agent: Version 26.10.2 (16-November-2026)</title>
-    <updated>2026-12-07T14:30:23.985498+00:00</updated>
+    <updated>2026-12-08T04:58:27.532610+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -169,7 +169,7 @@
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-cli-release-notes</id>
     <title>Mend CLI: Version 26.11.1.8 (30-November-2026)</title>
-    <updated>2026-12-07T14:30:23.985487+00:00</updated>
+    <updated>2026-12-08T04:58:27.532599+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -177,7 +177,7 @@
 &lt;p&gt;&lt;strong&gt;New Features and Updates&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;(SAST)&lt;/strong&gt; Agentic Triage is now available in the Mend CLI. Add the --agentic-triage flag to your mend code command (or set &lt;code&gt;MEND_SAST_AGENTIC_TRIAGE=true&lt;/code&gt;), and an AI agent assesses the new findings of the scan as true or false positives. To also keep them locally, add --agentic-triage-report &lt;file&gt; to write a JSON report. Please note that it requires &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/code-findings-triage"&gt;Code Findings Triage&lt;/a&gt; to be enabled for the organization.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;(SAST)&lt;/strong&gt; &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/code-findings-triage"&gt;Agentic Triage&lt;/a&gt; is now available in the Mend CLI. Add the --agentic-triage flag to your mend code command (or set &lt;code&gt;MEND_SAST_AGENTIC_TRIAGE=true&lt;/code&gt;), and an AI agent assesses the new findings of the scan as true or false positives. To also keep them locally, add --agentic-triage-report &lt;file&gt; to write a JSON report. Please note that it requires &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/code-findings-triage"&gt;Code Findings Triage&lt;/a&gt; to be enabled for the organization.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;(SCA)&lt;/strong&gt; Command output in scan results, such as failed build hooks, now utilizes short inline labels (**&lt;strong&gt;Out:&lt;/strong&gt;** and **&lt;strong&gt;Diag:&lt;/strong&gt;**) instead of multi-line headings. This change optimizes space in the pull-request view by excluding labels from the character limit, allowing more relevant output to be displayed. Additionally, these labels avoid using the word "error" to prevent triggering unrelated automations.&lt;/p&gt;
@@ -217,7 +217,7 @@
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-ai-release-notes</id>
     <title>Mend AI: Version 25.12.1 (05-January-2026)</title>
-    <updated>2026-12-07T14:30:23.985475+00:00</updated>
+    <updated>2026-12-08T04:58:27.532588+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -252,7 +252,7 @@
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-container-release-notes</id>
     <title>Mend Container: Version 26.10.2 (15-November-2026)</title>
-    <updated>2026-12-07T14:30:23.985462+00:00</updated>
+    <updated>2026-12-08T04:58:27.532576+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -270,7 +270,7 @@
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-sast-release-notes</id>
     <title>Mend SAST: Version 26.11.1 (30-November-2026)</title>
-    <updated>2026-12-07T14:30:23.985440+00:00</updated>
+    <updated>2026-12-08T04:58:27.532557+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -278,7 +278,7 @@
 &lt;p&gt;&lt;strong&gt;New Features and Updates&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;Agentic Triage is now available in the Mend CLI. Add the --agentic-triage flag to your mend code command (or set &lt;code&gt;MEND_SAST_AGENTIC_TRIAGE=true&lt;/code&gt;), and an AI agent assesses the new findings of the scan as true or false positives. To also keep them locally, add --agentic-triage-report &lt;file&gt; to write a JSON report. Please note that it requires &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/code-findings-triage"&gt;&lt;u&gt;Code Findings Triage&lt;/u&gt;&lt;/a&gt; to be enabled for the organization.&lt;/p&gt;
+&lt;p&gt;&lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/code-findings-triage"&gt;Agentic Triage&lt;/a&gt; is now available in the Mend CLI. Add the --agentic-triage flag to your mend code command (or set &lt;code&gt;MEND_SAST_AGENTIC_TRIAGE=true&lt;/code&gt;), and an AI agent assesses the new findings of the scan as true or false positives. To also keep them locally, add --agentic-triage-report &lt;file&gt; to write a JSON report. Please note that it requires &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/code-findings-triage"&gt;&lt;u&gt;Code Findings Triage&lt;/u&gt;&lt;/a&gt; to be enabled for the organization.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Introduced the ability to customize Mend's predefined rule set or define completely &lt;a data-scope="internal" href="https://docs.mend.io/platform/latest/protocol-customization"&gt;custom CWEs&lt;/a&gt; through a guided wizard, enabling security teams to represent proprietary vulnerability classes not covered by standard sets. These user-defined CWEs are treated as first-class citizens, appearing in scan configurations, compliance reporting, and workflow automation. The feature includes full version history for iterative tuning and reverts.&lt;/p&gt;
@@ -355,7 +355,7 @@
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-sca-release-notes</id>
     <title>Mend SCA: Version 26.10.2 (15-November-2026)</title>
-    <updated>2026-12-07T14:30:23.985407+00:00</updated>
+    <updated>2026-12-08T04:58:27.532525+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -385,7 +385,7 @@
   <entry>
     <id>https://docs.mend.io/platform/latest/mend-platform-release-notes</id>
     <title>Mend AppSec Platform: Version 26.11.1 (29-November-2026)</title>
-    <updated>2026-12-07T14:30:23.985364+00:00</updated>
+    <updated>2026-12-08T04:58:27.532486+00:00</updated>
     <author>
       <name>Mend Release Bot</name>
     </author>
@@ -397,10 +397,6 @@
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;SPDX Excel report updates&lt;/strong&gt;&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;Primary Purpose column (SPDX 2.3 only):&lt;/strong&gt; The Package Info sheet of the SPDX 2.3 Excel report now includes a &lt;strong&gt;Primary Purpose&lt;/strong&gt; column. This SPDX 2.3 field describes what a package is for (for example, Application, Library, Framework, Container, Operating System, Firmware, or Source). The SPDX JSON export already includes this field, so the Excel report is now aligned with it. The SPDX 2.2 Excel report is unchanged because the field is not part of SPDX 2.2.&lt;/p&gt;
