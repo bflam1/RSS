@@ -58,6 +58,9 @@
 <li>
 <p>Fixed an issue where the API returned a HeroDevs fix as the Top Fix for some vulnerabilities, while the UI showed no Top Fix. The API now returns a Top Fix only when an open-source fix is available, consistent with the UI.</p>
 </li>
+<li>
+<p>Fixed an issue where the LGPL 3.0 or later license was incorrectly assigned a high copyright risk score. The score has been adjusted from 78 (HIGH) to 65 (MEDIUM) to align with LGPL 3.0 and other similar license versions.</p>
+</li>
 </ul>
 
   </section>
@@ -146,40 +149,13 @@
   </section>
   <hr/>
   <section>
-    <h2><a href="https://docs.mend.io/platform/latest/mend-cli-release-notes">Mend CLI: Version 26.11.2.5 (14-December-2026)</a></h2>
-    <time datetime="2026-12-14T00:00:00+00:00">2026-12-14T00:00:00+00:00</time>
+    <h2><a href="https://docs.mend.io/platform/latest/mend-cli-release-notes">Mend CLI: Version 26.11.2.6 (16-December-2026)</a></h2>
+    <time datetime="2026-12-16T00:00:00+00:00">2026-12-16T00:00:00+00:00</time>
     
 <p><strong>New Features and Updates</strong></p>
 <ul>
 <li>
-<p><strong>(SCA)</strong> The pnpm package manager is now integrated as a standalone engine within the package-manager engines. This update enables direct resolution of pnpm projects from lockfiles (versions 5.3 through 9.0), including support for workspaces, scoped packages, and patched dependencies. Additionally, repository scans now correctly identify nested projects in pnpm 10+ environments where workspace packages are not explicitly listed in the configuration file, ensuring comprehensive coverage of workspace projects with independent lockfiles.</p>
-</li>
-</ul>
-<p><strong>Resolved Issues</strong></p>
-<ul>
-<li>
-<p><strong>(SAST)</strong> Fixed an issue where Mend CLI incorrectly detected node memory instead of container memory limits in Kubernetes environments. This caused the SAST engine to allocate excessive heap size, leading to incomplete scans. The CLI now correctly identifies cgroup memory limits to ensure appropriate resource allocation within containerized environments.</p>
-</li>
-<li>
-<p><strong>(SAST)</strong> Fixed an issue where Go scans could produce false positive findings due to name collisions between unexported functions in separate programs. The analysis engine now correctly distinguishes between same-named functions by qualifying internal declarations with their project-relative directory paths, ensuring accurate taint tracking across multiple Go packages.</p>
-</li>
-<li>
-<p><strong>(SAST)</strong> Fixed an issue where files were incorrectly reported as analyzed when an AST parser failed to generate an output file. These files are now correctly identified as skipped with a specific parser error status, ensuring accurate file status reporting across all supported languages.</p>
-</li>
-<li>
-<p><strong>(SAST)</strong> Fixed an issue where C# Gen2 engine analysis failed to propagate taint through extension methods when the receiver was derived from an indexer read on an external type, such as <code>Request.QueryString["key"]</code>. The fix ensures correct type resolution for indexer getters, enabling accurate detection of Path Traversal, ReDoS, and other vulnerabilities in these call shapes.</p>
-</li>
-<li>
-<p><strong>(SAST)</strong> Fixed an issue where the Go engine incorrectly resolved unexported functions by name only across separate programs within the same module. This led to false-positive findings, such as Path Traversal and Log Forging, where taint appeared to flow between unrelated <code>package main</code> programs. Function resolution is now correctly limited to the caller's own package, ensuring accurate analysis for Go projects with multiple command-line utilities.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where Python `uv` projects requesting packages with extras resulted in those extra dependencies being omitted from the dependency tree. The resolver now correctly identifies and includes these packages by utilizing `uv.lock` data, ensuring comprehensive vulnerability reporting for all installed components.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where scoped npm packages (e.g., `@scope/name`) read from the reachability cache would lose their call paths. This caused vulnerabilities within those packages to be incorrectly reported as unreachable. The fix ensures that call paths are correctly preserved for both public and private scoped packages when retrieved from the cache, providing accurate reachability results in subsequent scans.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where Yarn v1 dependencies aliased with the `yarn:` prefix were missing from scan results. The Mend CLI now correctly identifies and reports these aliased packages, ensuring a complete inventory and accurate vulnerability detection.</p>
+<p><strong>(SCA) </strong>Added support for assigning tags to an application when running an SCA scan with the Mend CLI. Pass tags in <code>key:value</code> format using the new <code>--application-tags</code> parameter or the <code>MEND_APPLICATION_TAGS</code> environment variable, for example, to mark the owning team, branch, or feature. Tags are applied when the application is explicitly specified in <code>--scope</code>. For details, see <a href="https://docs.mend.io/platform/latest/configure-the-mend-cli-for-sca" rel="external noreferrer">Configure the Mend CLI for SCA</a>.</p>
 </li>
 </ul>
 
@@ -251,84 +227,71 @@
   </section>
   <hr/>
   <section>
-    <h2><a href="https://docs.mend.io/integrations/latest/mend-for-github-com-release-notes">Mend for GitHub.com: Version 26.11.2 (13-December-2026)</a></h2>
-    <time datetime="2026-12-13T00:00:00+00:00">2026-12-13T00:00:00+00:00</time>
+    <h2><a href="https://docs.mend.io/integrations/latest/mend-for-github-com-release-notes">Mend for GitHub.com: Version 26.11.2.1 (18-December-2026)</a></h2>
+    <time datetime="2026-12-18T00:00:00+00:00">2026-12-18T00:00:00+00:00</time>
     
-<p><strong>New Features and Updates</strong></p>
-<ul>
-<li>
-<p><strong>(SAST)</strong> <a href="https://docs.mend.io/platform/latest/code-findings-triage">AI-based triage</a> for SAST findings is now generally available for <a href="https://docs.mend.io/integrations/latest/scan-your-custom-code-sast-with-mend-for-github#Viewing-the-AI-Triage-Results">Mend for GitHub.com</a>, enabling developers and security managers to quickly identify and prioritize real vulnerabilities in their SCM. This feature automates false positive detection, provides AI-generated explanations and exploitation paths, and significantly reduces manual review time.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> The pnpm package manager is now integrated as a standalone engine within the package-manager engines. This update enables direct resolution of pnpm projects from lockfiles (versions 5.3 through 9.0), including support for workspaces, scoped packages, and patched dependencies. Additionally, repository scans now correctly identify nested projects in pnpm 10+ environments where workspace packages are not explicitly listed in the configuration file, ensuring comprehensive coverage of workspace projects with independent lockfiles.</p>
-</li>
-</ul>
 <p><strong>Resolved Issues</strong></p>
 <ul>
 <li>
-<p>Updated Spring Framework to 7.0.11 in the Mend repository integrations to resolve known vulnerabilities.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where transitive optional dependencies in pnpm projects, such as platform-specific binaries for esbuild and Rollup, were not reported during scans. The resolution logic now correctly identifies and includes these dependencies from the lockfile, ensuring comprehensive vulnerability coverage and accurate reporting for all pnpm versions. Additionally, a follow-up fix prevents optional peer dependencies satisfied by root devDependencies from incorrectly appearing in production scans.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where Python `uv` projects requesting packages with extras resulted in those extra dependencies being omitted from the dependency tree. The resolver now correctly identifies and includes these packages by utilizing `uv.lock` data, ensuring comprehensive vulnerability reporting for all installed components.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where scoped npm packages (e.g., `@scope/name`) read from the reachability cache would lose their call paths. This caused vulnerabilities within those packages to be incorrectly reported as unreachable. The fix ensures that call paths are correctly preserved for both public and private scoped packages when retrieved from the cache, providing accurate reachability results in subsequent scans.</p>
-</li>
-<li>
-<p><strong>(SCA) </strong>Fixed an issue where reachability analysis for Java and Python would fail due to missing file paths. The update ensures that Gradle modules without physical directories are correctly handled and that Python sub-dependency paths are validated before graph building. These improvements prevent `NoSuchFileException` errors from causing silent failures in language analysis, ensuring more reliable scan results.</p>
-</li>
-<li>
-<p><strong>(SCA)</strong> Fixed an issue where pip dependencies with GitHub archive links in the requirements.txt file failed to resolve.</p>
+<p><strong>Hotfix:</strong> Updated packages to resolve security vulnerabilities.</p>
 </li>
 </ul>
 
   </section>
   <hr/>
   <section>
-    <h2><a href="https://docs.mend.io/integrations/latest/mend-for-github-enterprise-release-notes">Mend for GitHub Enterprise: Version 26.11.1.2 (03-December-2026)</a></h2>
-    <time datetime="2026-12-03T00:00:00+00:00">2026-12-03T00:00:00+00:00</time>
+    <h2><a href="https://docs.mend.io/integrations/latest/mend-for-github-enterprise-release-notes">Mend for GitHub Enterprise: Version 26.11.1.3 (17-December-2026)</a></h2>
+    <time datetime="2026-12-17T00:00:00+00:00">2026-12-17T00:00:00+00:00</time>
     
-<p><strong>New Features and Updates</strong></p>
+<p><strong>Resolved Issues</strong></p>
 <ul>
 <li>
-<p><strong>(SCA)</strong> Command output in scan results, such as failed build hooks, now utilizes short inline labels (**<strong>Out:</strong>** and **<strong>Diag:</strong>**) instead of multi-line headings. This change optimizes space in the pull-request view by excluding labels from the character limit, allowing more relevant output to be displayed. Additionally, these labels avoid using the word "error" to prevent triggering unrelated automations.</p>
-</li>
-</ul>
-
-  </section>
-  <hr/>
-  <section>
-    <h2><a href="https://docs.mend.io/integrations/latest/mend-for-gitlab-release-notes">Mend for GitLab: Version 26.11.1.2 (03-December-2026)</a></h2>
-    <time datetime="2026-12-03T00:00:00+00:00">2026-12-03T00:00:00+00:00</time>
-    
-<p><strong>New Features and Updates</strong></p>
+<p><strong>Hotfix: </strong></p>
 <ul>
 <li>
-<p><strong>(SCA)</strong> Command output in scan results, such as failed build hooks, now utilizes short inline labels (**<strong>Out:</strong>** and **<strong>Diag:</strong>**) instead of multi-line headings. This change optimizes space in the pull-request view by excluding labels from the character limit, allowing more relevant output to be displayed. Additionally, these labels avoid using the word "error" to prevent triggering unrelated automations.</p>
+<p>Updated packages to resolve security vulnerabilities.</p>
+</li>
+<li>
+<p>Fixed an issue where Mend Remediate for GitHub Enterprise could target a version that was still vulnerable to high-severity CVEs, instead of the version that resolves all open vulnerabilities.</p>
+</li>
+<li>
+<p>Fixed an issue where Mend Remediate for GitHub Enterprise did not create security pull requests for Gradle direct dependencies when the resolved version differed from the declared version.</p>
+</li>
+</ul>
 </li>
 </ul>
 
   </section>
   <hr/>
   <section>
-    <h2><a href="https://docs.mend.io/integrations/latest/mend-for-bitbucket-data-center-release-notes">Mend for Bitbucket DC: Version 26.11.1.2 (03-December-2026)</a></h2>
-    <time datetime="2026-12-03T00:00:00+00:00">2026-12-03T00:00:00+00:00</time>
+    <h2><a href="https://docs.mend.io/integrations/latest/mend-for-gitlab-release-notes">Mend for GitLab: Version 26.11.1.3 (17-December-2026)</a></h2>
+    <time datetime="2026-12-17T00:00:00+00:00">2026-12-17T00:00:00+00:00</time>
     
-<p><strong>New Features and Updates</strong></p>
+<p><strong>Resolved Issues</strong></p>
 <ul>
 <li>
-<p><strong>(SCA)</strong> Command output in scan results, such as failed build hooks, now utilizes short inline labels (**<strong>Out:</strong>** and **<strong>Diag:</strong>**) instead of multi-line headings. This change optimizes space in the pull-request view by excluding labels from the character limit, allowing more relevant output to be displayed. Additionally, these labels avoid using the word "error" to prevent triggering unrelated automations.</p>
+<p><strong>Hotfix: </strong>Updated packages to resolve security vulnerabilities.</p>
 </li>
 </ul>
 
   </section>
   <hr/>
   <section>
-    <h2><a href="https://github.com/mend/renovate-ce-ee/releases/tag/mend-renovate-enterprise-edition-11.0.0-beta1">Mend Renovate CC-EE: mend-renovate-enterprise-edition-11.0.0-beta1</a></h2>
-    <time datetime="2026-12-07T16:54:41+00:00">2026-12-07T16:54:41+00:00</time>
+    <h2><a href="https://docs.mend.io/integrations/latest/mend-for-bitbucket-data-center-release-notes">Mend for Bitbucket DC: Version 26.11.1.3 (17-December-2026)</a></h2>
+    <time datetime="2026-12-17T00:00:00+00:00">2026-12-17T00:00:00+00:00</time>
+    
+<p><strong>Resolved Issues</strong></p>
+<ul>
+<li>
+<p><strong>Hotfix: </strong>Updated packages to resolve security vulnerabilities.</p>
+</li>
+</ul>
+
+  </section>
+  <hr/>
+  <section>
+    <h2><a href="https://github.com/mend/renovate-ce-ee/releases/tag/16.1.0">Mend Renovate CC-EE: 16.1.0: Out-of-band security release</a></h2>
+    <time datetime="2026-12-20T18:11:59+00:00">2026-12-20T18:11:59+00:00</time>
     <p></p>
   </section>
   <hr/>
